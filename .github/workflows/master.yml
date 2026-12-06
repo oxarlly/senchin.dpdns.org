@@ -28,18 +28,16 @@ jobs:
     
     - name: 同步 node_modules 到 npm 仓库
       run: |
-         # 浅克隆目标仓库（仅最新一层，无历史，速度极快）
         git clone --depth 1 --branch master \
-           https://x-access-token:${{ secrets.GH_PAT }}@github.com/oxarlly/npm.git \
+          https://x-access-token:${{ secrets.GH_PAT }}@github.com/oxarlly/npm.git \
           target-npm-repo
-         # 清空旧的 node_modules，复制最新版本
         rm -rf target-npm-repo/node_modules
         cp -r node_modules target-npm-repo/
-         # 提交并推送
         cd target-npm-repo
         git add -A
         git commit -m "更新 node_modules" || echo "无变更，跳过提交"
         git push origin master
+
 
     # 配置 SSH 部署私钥
     - name: Setup Deploy Private Key
