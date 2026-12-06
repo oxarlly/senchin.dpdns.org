@@ -25,19 +25,6 @@ jobs:
       run: |
         npm install hexo-cli -g
         npm install --legacy-peer-deps
-    
-    - name: 同步 node_modules 到 npm 仓库
-      run: |
-        git clone --depth 1 --branch main \
-          https://x-access-token:${{ secrets.GH_PAT }}@github.com/oxarlly/npm.git \
-          target-npm-repo
-        rm -rf target-npm-repo/node_modules
-        cp -r node_modules target-npm-repo/
-        cd target-npm-repo
-        git add -A
-        git commit -m "更新 node_modules" || echo "无变更，跳过提交"
-        git push origin master
-
 
     # 配置 SSH 部署私钥
     - name: Setup Deploy Private Key
@@ -66,3 +53,16 @@ jobs:
         hexo clean
         hexo generate
         hexo deploy
+
+    
+    - name: 同步 node_modules 到 npm 仓库
+      run: |
+        git clone --depth 1 --branch main \
+          https://x-access-token:${{ secrets.GH_PAT }}@github.com/oxarlly/npm.git \
+          target-npm-repo
+        rm -rf target-npm-repo/node_modules
+        cp -r node_modules target-npm-repo/
+        cd target-npm-repo
+        git add -A
+        git commit -m "更新 node_modules" || echo "无变更，跳过提交"
+        git push origin master
