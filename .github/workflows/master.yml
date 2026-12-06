@@ -53,14 +53,3 @@ jobs:
         hexo clean
         hexo generate
         hexo deploy
-
-    - name: 同步 package.json 到 npm 仓库
-      run: |
-        mkdir target-npm-repo
-        cd target-npm-repo
-        git init
-        git remote add origin git@github.com:oxarlly/npm.git
-        cp ../package.json ../package-lock.json ./ 2>/dev/null || true
-        git add -A
-        git commit -m "更新 package.json"
-        git push -f origin HEAD:main
