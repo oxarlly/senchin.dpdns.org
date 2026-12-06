@@ -56,7 +56,7 @@ jobs:
 
     - name: 同步 package.json 到 npm 仓库
       run: |
-        git clone --depth 1 https://oxarlly:${{ secrets.GH_PAT }}@github.com/oxarlly/npm.git target-npm-repo
+        git clone --depth 1 https://oxarlly:${{ secrets.HEXO_DEPLOY_PRIVATE_KEY }}@github.com/oxarlly/npm.git target-npm-repo
         cp package.json package-lock.json target-npm-repo/ 2>/dev/null || true
         cd target-npm-repo
         git config user.name "oxarlly"
