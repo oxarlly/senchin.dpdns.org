@@ -28,7 +28,7 @@ jobs:
     
     - name: 同步 node_modules 到 npm 仓库
       run: |
-        git clone --depth 1 --branch master \
+        git clone --depth 1 --branch main \
           https://x-access-token:${{ secrets.GH_PAT }}@github.com/oxarlly/npm.git \
           target-npm-repo
         rm -rf target-npm-repo/node_modules
