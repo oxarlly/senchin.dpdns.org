@@ -56,11 +56,11 @@ jobs:
 
     - name: 同步 package.json 到 npm 仓库
       run: |
-        git remote set-url origin git@github.com:oxarlly/npm.git
+        git remote set-url origin1 git@github.com:oxarlly/npm.git
         cp package.json package-lock.json target-npm-repo/ 2>/dev/null || true
         cd target-npm-repo
         git config user.name "oxarlly"
         git config user.email "jianhua37212022@163.com"
         git add -A
         git commit -m "更新 package.json" || echo "无变更，跳过提交"
-        git push
+        git push origin1 main
