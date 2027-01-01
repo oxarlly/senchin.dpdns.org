@@ -21,7 +21,7 @@ comments: false
         {
             "title": "DAYBREAK FRONTLINE",
             "author": "めありー",
-            "url": "https://senchin.dpdns.org/music/mp3/DAYBREAK FRONTLINE.mp3",
+            "url": "music/mp3/DAYBREAK FRONTLINE.mp3",
             "pic": "https://senchin.dpdns.org/music/pic/DAYBREAK FRONTLINE.webp",
             "lrc": "https://senchin.dpdns.org/music/lrc/DAYBREAK FRONTLINE.txt"
         },
