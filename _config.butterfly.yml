@@ -57,7 +57,7 @@ social:
 # --------------------------------------
 
 # Favicon（网站图标）
-favicon: https://senchin.dpdns.org/media/favicon.webp
+favicon: media/favicon.webp
 
 # Avatar （头像）
 avatar:
@@ -74,7 +74,7 @@ index_img: media/bg.webp
 default_top_img:
 
 # The banner image of archive page
-archive_img: https://senchin.dpdns.org/archives/th.jpg
+archive_img: archives/th.jpg
 
 # If the banner of tag page not setting, it will show the top_img
 # note: tag page, not tags page （子标签页面的顶图）
