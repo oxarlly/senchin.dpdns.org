@@ -22,22 +22,22 @@ comments: false
             "title": "DAYBREAK FRONTLINE",
             "author": "めありー",
             "url": "/music/mp3/DAYBREAK FRONTLINE.mp3",
-            "pic": "https://senchin.dpdns.org/music/pic/DAYBREAK FRONTLINE.webp",
-            "lrc": "https://senchin.dpdns.org/music/lrc/DAYBREAK FRONTLINE.txt"
+            "pic": "/music/pic/DAYBREAK FRONTLINE.webp",
+            "lrc": "/music/lrc/DAYBREAK FRONTLINE.txt"
         },
         {
             "title": "Last Goodbye",
             "author": "Namic / Steeg / David Emde",
-            "url": "https://senchin.dpdns.org/music/mp3/Last Goodbye.mp3",
-            "pic": "https://senchin.dpdns.org/music/pic/Last Goodbye.webp",
-            "lrc": "https://senchin.dpdns.org/music/lrc/Last Goodbye.txt"
+            "url": "/music/mp3/Last Goodbye.mp3",
+            "pic": "/music/pic/Last Goodbye.webp",
+            "lrc": "/music/lrc/Last Goodbye.txt"
         },
         {
             "title": "あの夏が飽和する",
             "author": "カンザキイオリ / 花譜",
-            "url": "https://senchin.dpdns.org/music/mp3/あの夏が飽和する.mp3",
-            "pic": "https://senchin.dpdns.org/music/pic/あの夏が飽和する.webp",
-            "lrc": "https://senchin.dpdns.org/music/lrc/あの夏が飽和する.txt"
+            "url": "/music/mp3/あの夏が飽和する.mp3",
+            "pic": "/music/pic/あの夏が飽和する.webp",
+            "lrc": "/music/lrc/あの夏が飽和する.txt"
         },
         {
             "title": "あわく心模様",
